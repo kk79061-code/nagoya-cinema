@@ -919,5 +919,17 @@
   "name": "[1217]LArc-en-Ciel 35th",
   "g": null,
   "checked": "20261217"
+ },
+ "tomorrowxtogetherworldtourstealthewindライブビューイング": {
+  "name": "「TOMORROW X TOGETHER WORLD TOUR <STEAL THE WIND>」ライブビューイング",
+  "g": "その他",
+  "by": "name",
+  "checked": "20261217"
+ },
+ "tomorrowxtogetherworldtourstealthewind": {
+  "name": "TOMORROW X TOGETHER WORLD TOUR <STEAL THE WIND>",
+  "g": "その他",
+  "by": "name",
+  "checked": "20261217"
  }
 }
