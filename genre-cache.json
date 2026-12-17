@@ -788,7 +788,7 @@
  "vシネクスト超宇宙刑事ギャバンインフィニティ": {
   "name": "Vシネクスト超宇宙刑事ギャバン インフィニティ",
   "g": null,
-  "checked": "20261211"
+  "checked": "20261218"
  },
  "モーニング娘26コンサートツアー秋超heartful11final小田さくら卒業スペシャルライブビューイング": {
   "name": "モーニング娘。’26 コンサートツアー秋「超 Heartful 11」Final ~小田さくら卒業スペシャル~ ライブビューイング",
@@ -931,5 +931,11 @@
   "g": "その他",
   "by": "name",
   "checked": "20261217"
+ },
+ "tomorrowxtogetherworldtour": {
+  "name": "TOMORROW X TOGETHER WORLD TOUR",
+  "g": "その他",
+  "by": "name",
+  "checked": "20261218"
  }
 }
