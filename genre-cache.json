@@ -943,5 +943,37 @@
   "g": "その他",
   "by": "name",
   "checked": "20261218"
+ },
+ "20262027teamconcerttourmark": {
+  "name": "2026-2027 &TEAM CONCERT TOUR Mark",
+  "g": "洋画",
+  "tmdb": 782169,
+  "title": "2026",
+  "q": "2026",
+  "by": "tmdb",
+  "checked": "20261219"
+ },
+ "すとろべりーめもりーvol10thanniversaryすとぷりarenatourディレイビューイング": {
+  "name": "すとろべりーめもりー Vol.10th anniversary~すとぷり ARENA TOUR~ ディレイ・ビューイング",
+  "g": "その他",
+  "by": "name",
+  "checked": "20261219"
+ },
+ "20262027teamconcerttourmarkonyouライブビューイング": {
+  "name": "「2026-2027&TEAM CONCERT TOUR ’Mark on You’」ライブビューイング",
+  "g": "その他",
+  "by": "name",
+  "checked": "20261219"
+ },
+ "にじさんじgirlsidolfestival虹をつないで未来を見つけてライブビューイング": {
+  "name": "にじさんじ Girls Idol Festival~虹をつないで、未来を見つけて~」ライブ・ビューイング",
+  "g": "その他",
+  "by": "name",
+  "checked": "20261219"
+ },
+ "髑髏城の七十七人プロジェクト1髑髏城の七人アカドクロ": {
+  "name": "髑髏城の七十七人プロジェクト 1『髑髏城の七人~アカドクロ』",
+  "g": null,
+  "checked": "20261219"
  }
 }
