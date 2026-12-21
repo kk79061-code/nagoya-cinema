@@ -720,7 +720,7 @@
  "ミラジョヴォヴィッチinプロテクター": {
   "name": "ミラ・ジョヴォヴィッチ in プロテクター",
   "g": null,
-  "checked": "20261215"
+  "checked": "20261222"
  },
  "羊の皮を着たケモノ": {
   "name": "羊の皮を着たケモノ",
@@ -1007,5 +1007,95 @@
   "q": "ラブ・アクチュアリー",
   "by": "tmdb",
   "checked": "20261221"
+ },
+ "機動戦士ガンダムseeddistinyスペシャルエディションiiそれぞれの剣hdリマスター": {
+  "name": "機動戦士ガンダム SEED DISTINY スペシャルエディション II それぞれの剣 HDリマスター",
+  "g": "アニメ",
+  "tmdb": 39228,
+  "title": "機動戦士ガンダム",
+  "q": "機動戦士ガンダム",
+  "by": "tmdb",
+  "checked": "20261222"
+ },
+ "marinesdocumentary2026playmustgoon": {
+  "name": "MARINES DOCUMENTARY 2026 PLAY MUST GO ON",
+  "g": "邦画",
+  "tmdb": 1887123,
+  "title": "MARINES DOCUMENTARY 2026 PLAY MUST GO ON",
+  "q": "MARINES DOCUMENTARY 2026 PLAY MUST GO ON",
+  "by": "tmdb",
+  "checked": "20261222"
+ },
+ "機動戦士ガンダムseeddistinyスペシャルエディション砕かれた世界hdリマスター": {
+  "name": "機動戦士ガンダム SEED DISTINY スペシャルエディション 砕かれた世界 HDリマスター",
+  "g": "アニメ",
+  "tmdb": 39228,
+  "title": "機動戦士ガンダム",
+  "q": "機動戦士ガンダム",
+  "by": "tmdb",
+  "checked": "20261222"
+ },
+ "オペラ座の怪人午前十時の映画祭16": {
+  "name": "オペラ座の怪人(午前十時の映画祭16)",
+  "g": "洋画",
+  "tmdb": 9833,
+  "title": "オペラ座の怪人",
+  "q": "オペラ座の怪人",
+  "by": "tmdb",
+  "checked": "20261222"
+ },
+ "中島みゆき夜会vol18橋の下のアルカディア劇場版": {
+  "name": "中島みゆき 夜会VOL.18「橋の下のアルカディア」劇場版",
+  "g": "邦画",
+  "tmdb": 701492,
+  "title": "中島みゆき 「夜会工場」",
+  "q": "中島みゆき",
+  "by": "tmdb",
+  "checked": "20261222"
+ },
+ "theozudiaries小津ダイアリー": {
+  "name": "The Ozu Diaries 小津ダイアリー",
+  "g": "洋画",
+  "tmdb": 1423984,
+  "title": "The Ozu Diaries",
+  "q": "The Ozu Diaries 小津ダイアリー",
+  "by": "tmdb",
+  "checked": "20261222"
+ },
+ "文豪ストレイドッグスdeadapple": {
+  "name": "文豪ストレイドッグス DEAD APPLE",
+  "g": "アニメ",
+  "tmdb": 483455,
+  "title": "文豪ストレイドッグス DEAD APPLE",
+  "q": "文豪ストレイドッグス DEAD APPLE",
+  "by": "tmdb",
+  "checked": "20261222"
+ },
+ "ジュマンジオープンワールド": {
+  "name": "ジュマンジ オープンワールド",
+  "g": "洋画",
+  "tmdb": 1260649,
+  "title": "ジュマンジ／オープンワールド",
+  "q": "ジュマンジ オープンワールド",
+  "by": "tmdb",
+  "checked": "20261222"
+ },
+ "byebyelove探偵はbarにいる": {
+  "name": "BYE BYE LOVE 探偵はBARにいる",
+  "g": "邦画",
+  "tmdb": 1657317,
+  "title": "BYE BYE LOVE 探偵はBARにいる",
+  "q": "BYE BYE LOVE 探偵はBARにいる",
+  "by": "tmdb",
+  "checked": "20261222"
+ },
+ "sukiyaki上を向いて歩こう": {
+  "name": "SUKIYAKI 上を向いて歩こう",
+  "g": "邦画",
+  "tmdb": 1621673,
+  "title": "SUKIYAKI 上を向いて歩こう",
+  "q": "SUKIYAKI 上を向いて歩こう",
+  "by": "tmdb",
+  "checked": "20261222"
  }
 }
