@@ -1142,5 +1142,62 @@
   "q": "最終楽章 響け!ユーフォニアム",
   "by": "tmdb",
   "checked": "20261225"
+ },
+ "1227larcenciel35th": {
+  "name": "[1227]LArc-en-Ciel 35th",
+  "g": null,
+  "checked": "20261226"
+ },
+ "浜田省吾aplaceinthesunat渚園summerof1988": {
+  "name": "浜田省吾「A PLACE IN THE SUN at 渚園 Summer of 1988」",
+  "g": "邦画",
+  "tmdb": 1820676,
+  "title": "浜田省吾『ON THE ROAD 1988』",
+  "q": "浜田省吾",
+  "by": "tmdb",
+  "checked": "20261226"
+ },
+ "larcenciel35thlanniversarytourliveviewing東京公演": {
+  "name": "L’Arc-en-Ciel 35th L’Anniversary TOUR LIVE VIEWING<東京公演>",
+  "g": "その他",
+  "by": "name",
+  "checked": "20261226"
+ },
+ "ライブビューイングミュージカル刀剣乱舞真剣乱舞祭2026": {
+  "name": "ライブビューイング ミュージカル『刀剣乱舞』 ~真剣乱舞祭2026~",
+  "g": "その他",
+  "by": "name",
+  "checked": "20261226"
+ },
+ "プロジェクトセカイcolorfullive6thcrossingライブビューイング神戸公演": {
+  "name": "プロジェクトセカイ COLORFUL LIVE 6th - Crossing -ライブビューイング<神戸公演>",
+  "g": "その他",
+  "by": "name",
+  "checked": "20261226"
+ },
+ "からぴちパラダイスarenatour2026シンフォニーエクスプレスライブビューイング北九州メッセ公演": {
+  "name": "からぴちパラダイスARENA TOUR 2026 ~シンフォニーエクスプレス~ライブビューイング<北九州メッセ公演>",
+  "g": "その他",
+  "by": "name",
+  "checked": "20261226"
+ },
+ "髑髏城の七十七人プロジェクト3髑髏城の七人season風": {
+  "name": "髑髏城の七十七人プロジェクト 3『髑髏城の七人~Season風』",
+  "g": null,
+  "checked": "20261226"
+ },
+ "ガールズパンツァー最終章": {
+  "name": "ガールズ&パンツァー 最終章",
+  "g": "アニメ",
+  "tmdb": 1592548,
+  "title": "ガールズ＆パンツァー 最終章 第5話",
+  "q": "ガールズ&パンツァー 最終章",
+  "by": "tmdb",
+  "checked": "20261226"
+ },
+ "からぴちパラダイスarenatour2026シンフォニーエクスプレス北九州メッセ公演": {
+  "name": "からぴちパラダイス ARENA TOUR 2026 〜シンフォニーエクスプレス〜 北九州メッセ公演",
+  "g": null,
+  "checked": "20261226"
  }
 }
