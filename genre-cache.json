@@ -1199,5 +1199,26 @@
   "name": "からぴちパラダイス ARENA TOUR 2026 〜シンフォニーエクスプレス〜 北九州メッセ公演",
   "g": null,
   "checked": "20261226"
+ },
+ "btsworldtourariranginjakarta": {
+  "name": "BTS WORLD TOUR 'ARIRANG' IN JAKARTA",
+  "g": "その他",
+  "by": "name",
+  "checked": "20261227"
+ },
+ "btsworldtourariranginjakartaライブビューイング": {
+  "name": "BTS WORLD TOUR ARIRANG IN JAKARTA ライブビューイング",
+  "g": "その他",
+  "by": "name",
+  "checked": "20261227"
+ },
+ "松岡ひとみのシネマコネクションvol107人生を変えたコントトークイベント付き上映会": {
+  "name": "【松岡ひとみのシネマコネクションVOL.107】『人生を変えたコント』トークイベント付き上映会",
+  "g": "邦画",
+  "tmdb": 1790602,
+  "title": "人生を変えたコント",
+  "q": "人生を変えたコント",
+  "by": "tmdb",
+  "checked": "20261227"
  }
 }
