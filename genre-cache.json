@@ -1220,5 +1220,97 @@
   "q": "人生を変えたコント",
   "by": "tmdb",
   "checked": "20261227"
+ },
+ "十周年記念特別公演舞台刀剣乱舞陽伝月と太陽と星々よ前編ライブビューイング": {
+  "name": "十周年記念特別公演 舞台『刀剣乱舞』陽伝 月と太陽と星々よ<前編> ライブビューイング",
+  "g": "その他",
+  "by": "name",
+  "checked": "20261228"
+ },
+ "十周年記念特別公演舞台刀剣乱舞陽伝月と太陽と星々よ後編ライブビューイング": {
+  "name": "十周年記念特別公演 舞台『刀剣乱舞』陽伝 月と太陽と星々よ<後編> ライブビューイング",
+  "g": "その他",
+  "by": "name",
+  "checked": "20261228"
+ },
+ "happynewyear2027映画ギヴン": {
+  "name": "【HAPPY NEW YEAR 2027】映画 ギヴン",
+  "g": "アニメ",
+  "tmdb": 632632,
+  "title": "映画 ギヴン",
+  "q": "映画 ギヴン",
+  "by": "tmdb",
+  "checked": "20261228"
+ },
+ "happynewyear2027ヒプノシスマイクdivisionrapbattle": {
+  "name": "【HAPPY NEW YEAR 2027】ヒプノシスマイク Division Rap Battle",
+  "g": "アニメ",
+  "tmdb": 1412811,
+  "title": "ヒプノシスマイク -Division Rap Battle-",
+  "q": "ヒプノシスマイク Division Rap Battle",
+  "by": "tmdb",
+  "checked": "20261228"
+ },
+ "happynewyear2027kingofprismyourendlesscallみんなきらめけプリズムツアーズ": {
+  "name": "【HAPPY NEW YEAR 2027】KING OF PRISM Your Endless Call み~んなきらめけ!プリズム☆ツアーズ",
+  "g": "アニメ",
+  "tmdb": 1504916,
+  "title": "KING OF PRISM-Your Endless Call-み～んなきらめけ！プリズム☆ツアーズ",
+  "q": "KING OF PRISM Your Endless Call み~んなきらめけ!プリズム☆ツアーズ",
+  "by": "tmdb",
+  "checked": "20261228"
+ },
+ "happynewyear2027kingofprismdramaticprism1": {
+  "name": "【HAPPY NEW YEAR 2027】KING OF PRISM Dramatic PRISM.1",
+  "g": "アニメ",
+  "tmdb": 1337268,
+  "title": "KING OF PRISM Dramatic PRISM.1",
+  "q": "KING OF PRISM Dramatic PRISM.1",
+  "by": "tmdb",
+  "checked": "20261228"
+ },
+ "happynewyear2027kingofprismpridethehero": {
+  "name": "【HAPPY NEW YEAR 2027】KING OF PRISM PRIDE the HERO",
+  "g": "アニメ",
+  "tmdb": 432058,
+  "title": "KING OF PRISM -PRIDE the HERO-",
+  "q": "KING OF PRISM PRIDE the HERO",
+  "by": "tmdb",
+  "checked": "20261228"
+ },
+ "happynewyear2027kingofprisnbyprettyrhythm": {
+  "name": "【HAPPY NEW YEAR 2027】KING OF PRISN by PrettyRhythm",
+  "g": "アニメ",
+  "tmdb": 8587,
+  "title": "ライオン・キング",
+  "q": "KING",
+  "by": "tmdb",
+  "checked": "20261228"
+ },
+ "十周年記念特別公演舞台刀剣乱舞陽伝月と太陽と星々よライブビューイング後編": {
+  "name": "十周年記念特別公演 舞台『刀剣乱舞』陽伝 月と太陽と星々よ ライブビューイング <後編>",
+  "g": "その他",
+  "by": "name",
+  "checked": "20261228"
+ },
+ "髑髏城の七十七人プロジェクト4修羅天魔髑髏城の七人season極": {
+  "name": "髑髏城の七十七人プロジェクト 4『修羅天魔~髑髏城の七人 Season極』",
+  "g": null,
+  "checked": "20261228"
+ },
+ "十周年記念特別公演舞台刀剣乱舞陽伝月と太陽と星々よライブビューイング前編": {
+  "name": "十周年記念特別公演 舞台『刀剣乱舞』陽伝 月と太陽と星々よ ライブビューイング <前編>",
+  "g": "その他",
+  "by": "name",
+  "checked": "20261228"
+ },
+ "ゼンブオブトーキョー": {
+  "name": "ゼンブ・オブ・トーキョー",
+  "g": "邦画",
+  "tmdb": 1328409,
+  "title": "ゼンブ・オブ・トーキョー",
+  "q": "ゼンブ・オブ・トーキョー",
+  "by": "tmdb",
+  "checked": "20261228"
  }
 }
